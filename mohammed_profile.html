@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Ouahman - Student Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .project-card { transition: transform 0.3s ease; }
+    .project-card:hover { transform: translateY(-5px); }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+  <!-- Navigation -->
+  <nav class="fixed w-full bg-gray-800 bg-opacity-90 backdrop-blur-sm z-50 py-4">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-xl font-bold">Mohammed Ouahman</div>
+      <div class="hidden md:flex space-x-6">
+        <a href="#about" class="hover:text-blue-400">About</a>
+        <a href="#skills" class="hover:text-blue-400">Skills</a>
+        <a href="#projects" class="hover:text-blue-400">Projects</a>
+        <a href="#contact" class="hover:text-blue-400">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center justify-center pt-16">
+    <div class="text-center">
+      <h1 class="text-5xl font-bold mb-4">Mohammed Ouahman</h1>
+      <h2 class="text-2xl text-blue-400 mb-6">Aspiring Full-Stack Web Developer</h2>
+      <p class="max-w-2xl mx-auto text-lg">
+        Motivated IT student from Morocco, currently learning programming and web development.  
+        Passionate about building simple yet meaningful projects as part of my learning journey.
+      </p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-800">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6">About Me</h2>
+      <p class="max-w-3xl mx-auto text-lg">
+        I am currently completing my first year of IT studies, with experience in algorithmics, object-oriented programming, static and dynamic websites, databases, and introductory security.  
+        I am eager to grow into a full-stack developer and continuously improve my skills.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-12 text-center">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="bg-gray-800 p-6 rounded-lg text-center">
+          <i data-feather="code" class="w-10 h-10 mx-auto mb-4 text-blue-400"></i>
+          <h3 class="font-bold">Programming</h3>
+          <p>Python, JavaScript, OOP</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg text-center">
+          <i data-feather="layout" class="w-10 h-10 mx-auto mb-4 text-blue-400"></i>
+          <h3 class="font-bold">Web Development</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg text-center">
+          <i data-feather="database" class="w-10 h-10 mx-auto mb-4 text-blue-400"></i>
+          <h3 class="font-bold">Databases</h3>
+          <p>MySQL basics</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg text-center">
+          <i data-feather="tool" class="w-10 h-10 mx-auto mb-4 text-blue-400"></i>
+          <h3 class="font-bold">Tools</h3>
+          <p>GitHub, VS Code</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Projects Section -->
+<section id="projects" class="py-20 bg-gray-800">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-12 text-center">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+
+      <div class="project-card bg-gray-700 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-2">Student Grade Calculator</h3>
+        <p class="mb-4">Python program to calculate and display student averages.</p>
+        <a href="https://github.com/yourusername/student-grade-calculator" target="_blank" 
+           class="text-blue-400 hover:underline">🔗 View Project</a>
+      </div>
+
+      <div class="project-card bg-gray-700 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-2">Portfolio Website</h3>
+        <p class="mb-4">Static personal website built using HTML and CSS.</p>
+        <a href="https://github.com/yourusername/portfolio-website" target="_blank" 
+           class="text-blue-400 hover:underline">🔗 View Project</a>
+      </div>
+
+      <div class="project-card bg-gray-700 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-2">To-Do List App</h3>
+        <p class="mb-4">JavaScript app for managing daily tasks.</p>
+        <a href="https://github.com/yourusername/todo-list" target="_blank" 
+           class="text-blue-400 hover:underline">🔗 View Project</a>
+      </div>
+
+      <div class="project-card bg-gray-700 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-2">Library Database</h3>
+        <p class="mb-4">Simple system using MySQL + PHP to manage books.</p>
+        <a href="https://github.com/yourusername/library-database" target="_blank" 
+           class="text-blue-400 hover:underline">🔗 View Project</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">Get in Touch</h2>
+    <form action="https://formspree.io/f/xyznwawl" method="POST" class="max-w-lg mx-auto space-y-4">
+      
+      <input type="text" name="name" placeholder="Your Name" required
+             class="w-full p-3 rounded bg-gray-800 text-white border border-gray-600">
+      
+      <input type="email" name="_replyto" placeholder="Your Email" required
+             class="w-full p-3 rounded bg-gray-800 text-white border border-gray-600">
+      
+      <textarea name="message" rows="5" placeholder="Your Message" required
+                class="w-full p-3 rounded bg-gray-800 text-white border border-gray-600"></textarea>
+      
+      <button type="submit" class="bg-blue-500 hover:bg-blue-600 px-6 py-3 rounded-lg font-bold">
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+ <footer class="py-10 bg-gray-900 border-t border-gray-700">
+  <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+    <!-- Footer Info -->
+    <div class="mb-6 md:mb-0 text-center md:text-left">
+      <div class="text-xl font-bold">Mohammed Ouahman</div>
+      <p class="mt-2 text-gray-400">© 2025 Mohammed Ouahman. All rights reserved.</p>
+    </div>
+    <!-- Social Icons -->
+    <div class="flex space-x-6">
+      <a href="https://github.com/yourusername" target="_blank" class="text-gray-400 hover:text-blue-400">
+        <i data-feather="github"></i>
+      </a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" class="text-gray-400 hover:text-blue-400">
+        <i data-feather="linkedin"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+  <script> feather.replace(); </script>
+</body>
+</html>
+
